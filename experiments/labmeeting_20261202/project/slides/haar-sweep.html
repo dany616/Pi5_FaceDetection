@@ -1,0 +1,22 @@
+<section id="haar-sweep" class="alt" data-transition="fade">
+<div class="head">
+<p class="eyebrow">HAAR CASCADE · EXP03</p>
+<h2>Haar 파라미터 탐색</h2>
+</div>
+<p class="lead">같은 정면 60프레임에 전처리 3종 × (scaleFactor, minNeighbors) 3조합 적용 · frontalface_default 모델</p>
+<div class="bars" style="gap:12px">
+<div class="bar-row"><p class="bar-label bar-head">전처리 · sf · minN</p><p class="bar-head" style="flex:1">검출된 프레임 (60장 중)</p><p class="bar-val bar-head">검출</p><p class="bar-ms bar-head">처리 시간</p></div>
+<div class="bar-row"><p class="bar-label">없음 · 1.1 · 5</p><div class="track"><div class="bar" style="width:0%"></div></div><p class="bar-val">0/60</p><p class="bar-ms">22.2ms</p></div>
+<div class="bar-row"><p class="bar-label">없음 · 1.1 · 3</p><div class="track"><div class="bar" style="width:6.7%"></div></div><p class="bar-val">4/60</p><p class="bar-ms">21.7ms</p></div>
+<div class="bar-row"><p class="bar-label">없음 · 1.05 · 3</p><div class="track"><div class="bar" style="width:48.3%"></div></div><p class="bar-val">29/60</p><p class="bar-ms">43.2ms</p></div>
+<div class="bar-row"><p class="bar-label">equalizeHist · 1.1 · 5</p><div class="track"><div class="bar" style="width:0%"></div></div><p class="bar-val">0/60</p><p class="bar-ms">25.6ms</p></div>
+<div class="bar-row"><p class="bar-label">equalizeHist · 1.1 · 3</p><div class="track"><div class="bar" style="width:35%"></div></div><p class="bar-val">21/60</p><p class="bar-ms">25.3ms</p></div>
+<div class="bar-row"><p class="bar-label">equalizeHist · 1.05 · 3</p><div class="track"><div class="bar" style="width:76.7%"></div></div><p class="bar-val">46/60</p><p class="bar-ms">50.2ms</p></div>
+<div class="bar-row"><p class="bar-label">CLAHE · 1.1 · 5</p><div class="track"><div class="bar" style="width:18.3%"></div></div><p class="bar-val">11/60</p><p class="bar-ms">27.7ms</p></div>
+<div class="bar-row"><p class="bar-label pick">CLAHE · 1.1 · 3 (선정)</p><div class="track"><div class="bar pick" style="width:81.7%"></div></div><p class="bar-val">49/60</p><p class="bar-ms">28.3ms</p></div>
+<div class="bar-row"><p class="bar-label">CLAHE · 1.05 · 3</p><div class="track"><div class="bar" style="width:100%"></div></div><p class="bar-val">60/60</p><p class="bar-ms">54.2ms</p></div>
+</div>
+<p class="small">처리 시간은 프레임당 검출 시간으로, 30 fps를 지키려면 약 33ms 이하여야 함 · 다른 모델은 alt2 최고 10/60, alt 최고 1/60</p>
+<div class="foot"><p class="foot-src">EXP03 (오프라인 비교, CLAHE clipLimit 2.0 · tile 8×8)</p><p class="foot-pg"></p></div>
+<aside>같은 60프레임을 고정해 두고 전처리와 파라미터만 바꿔서 비교했습니다. 전처리 중에서는 CLAHE, 즉 국소 대비 보정의 효과가 가장 컸습니다. scaleFactor를 1.05로 줄이면 60장 모두 잡히지만 검출에 프레임당 54ms가 걸려 약 18fps로 떨어집니다. 그래서 30fps를 유지하면서 가장 많이 잡은 CLAHE, scaleFactor 1.1, minNeighbors 3을 후보로 골랐습니다. minNeighbors를 3으로 낮추면 오검출이 늘 수 있다는 점이 다음 슬라이드의 문제로 이어집니다.</aside>
+</section>

@@ -1,0 +1,16 @@
+<section id="same-frame" class="alt" data-transition="fade">
+<div class="head">
+<p class="eyebrow">YUNET 전환 · EXP07</p>
+<h2>같은 프레임 비교</h2>
+</div>
+<div style="display:flex; flex-direction:column; gap:12px; width:1440px">
+<div style="display:flex; gap:9px">
+<h3 style="flex:1; color:#8F470B">Haar + CLAHE (minN 3): 가슴 무늬</h3>
+<h3 style="flex:1; color:#2A62BC">YuNet (기준 0.9): 얼굴, 신뢰도 0.92</h3>
+</div>
+<img class="shot" src="/_blob/26280773a5b160895f56e882087d9ec7" alt="같은 흑백 프레임을 두 검출기에 넣은 결과. 왼쪽 Haar는 후드티 가슴 무늬 (246,287)에 박스, 오른쪽 YuNet은 얼굴 (309,171)에 박스와 랜드마크" style="width:1440px; height:448px">
+</div>
+<p class="lead">EXP06 원본 6프레임: Haar 4/6 (t=20s, 25s는 옷 무늬 선택) · <b class="ink">YuNet 6/6</b>, 신뢰도 0.91–0.92</p>
+<div class="foot"><p class="foot-src">EXP07 · EXP06에서 저장한 원본 프레임(t=20s)을 두 검출기에 그대로 입력</p><p class="foot-pg"></p></div>
+<aside>검출기를 바꾸기 전에, 조건 차이 없이 비교하려고 EXP06에서 저장해 둔 원본 프레임 6장을 두 검출기에 똑같이 넣었습니다. 이 장면은 Haar가 오검출했던 t=20초 프레임입니다. 같은 프레임인데 Haar는 가슴 무늬를, YuNet은 얼굴을 잡았고 눈, 코, 입꼬리 랜드마크도 함께 나왔습니다. 6장 전체로는 Haar가 4장, YuNet이 6장 모두 맞혔습니다. YuNet은 OpenCV Zoo의 2023년 모델(약 230KB)이고, 흑백 프레임을 3채널로 복제해서 넣었습니다. 여기서 신뢰도가 0.91–0.92로 기본 기준 0.9에 붙어 있다는 점이 뒤에서 중요해집니다.</aside>
+</section>

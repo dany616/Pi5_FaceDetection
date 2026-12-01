@@ -1,0 +1,21 @@
+{
+  "id": "EXP06",
+  "tag": "clahe-minN3",
+  "started": "2026-12-01 20:31",
+  "note": "1번 후보 정식 실험, 정면 착석",
+  "detector": "haar_frontalface_default",
+  "size": [
+    640,
+    400
+  ],
+  "clahe": true,
+  "scale_factor": 1.1,
+  "min_neighbors": 3,
+  "min_size": [
+    50,
+    50
+  ],
+  "duration": 30.0,
+  "show": true,
+  "screenshot_at": 10.0
+}

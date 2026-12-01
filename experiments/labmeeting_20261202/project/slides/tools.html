@@ -1,0 +1,27 @@
+<section id="tools" data-transition="fade">
+<div class="head">
+<p class="eyebrow">배경 · 실험 방법</p>
+<h2>실험 기록 도구</h2>
+</div>
+<div class="row" style="gap:64px; align-items:flex-start">
+<div style="flex:1; display:flex; flex-direction:column; gap:28px">
+<div class="card rise" style="--i:0">
+<p class="tag">--exp 태그 --note "메모"</p>
+<h3>실험마다 폴더 하나에 자동 기록</h3>
+<p class="cap">설정, 프레임별 로그(좌표 · 신뢰도 · 동작), 태깅 스냅샷, 동작별 스크린샷, 요약(summary.md)을 저장하고 실험 목록에 한 줄 추가</p>
+<p class="cap mono">EXP10_t07.9s_down_face.jpg</p>
+</div>
+<div class="card rise" style="--i:1">
+<p class="tag">--script pose</p>
+<h3>모니터에 시간대별 동작 안내</h3>
+<p class="cap">정면 → 고개 숙임 → 정면 → 왼쪽 → 오른쪽 → 정면 (5초씩), 전환 1초 전 노란색 경고. 끝나면 동작별 · 기준값별 검출률 표 자동 생성</p>
+</div>
+</div>
+<div style="display:flex; flex-direction:column; gap:12px">
+<img class="shot" src="/_blob/a8b2505dbe601e38424995d42ae2ea7c" alt="Pi 모니터의 face_center 미리보기 창: 고개 숙임 안내 문구가 아래에 표시되고, 얼굴이 신뢰도 0.65로 검출됨" style="width:720px; height:524px">
+<p class="shot-cap">실제 Pi 모니터의 미리보기 창 (EXP10, t=7.5s)<br>고개 숙임 단계에서도 신뢰도 0.65로 검출</p>
+</div>
+</div>
+<div class="foot"><p class="foot-src">화면: EXP10 데스크톱 스크린샷에서 미리보기 창 부분</p><p class="foot-pg"></p></div>
+<aside>실험을 랩미팅에서 재현 가능하게 보여드리려고 기록 도구를 먼저 만들었습니다. --exp 옵션으로 실행하면 실험 번호가 자동으로 붙은 폴더에 설정, 로그, 스냅샷, 스크린샷, 요약이 남습니다. 스냅샷 파일명에 경과 시간과 동작, 검출 여부가 들어가서 예시 이미지를 고르기 쉽습니다. 자세 변화 실험에서는 --script로 모니터 아래에 '지금 할 동작'을 띄워서, 피험자가 타이밍을 맞추고 결과도 동작별로 집계되게 했습니다. 참고로 초기 실험(EXP01~03)은 이 도구 이전이라 이미지가 재부팅 때 사라졌고 수치만 남아 있습니다.</aside>
+</section>

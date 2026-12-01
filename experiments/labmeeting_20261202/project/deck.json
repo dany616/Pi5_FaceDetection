@@ -1,0 +1,27 @@
+{
+  "v": 5,
+  "createdOnFiles": {"v": 1, "at": "2026-12-02T01:05:05+09:00"},
+  "lists": "css",
+  "format": {"v": 1, "shared": ["project/deck.css"]},
+  "title": "DriverFace 얼굴 검출 실험",
+  "cover": "cover",
+  "order": [
+    "cover", "goal", "viz", "tools",
+    "timeline", "haar-fail", "haar-sweep", "haar-exp06",
+    "same-frame", "statement",
+    "score-issue", "pose", "threshold", "empty",
+    "decision", "next"
+  ],
+  "sections": {
+    "s1": {"description": "배경: 목표와 시스템 구성, 시각화 화면, 실험 기록 도구", "start": "cover"},
+    "s2": {"description": "Haar Cascade: 실험 개요, 기본값 실패, 파라미터 탐색, CLAHE 튜닝의 한계", "start": "timeline"},
+    "s3": {"description": "YuNet 전환: 같은 프레임 비교와 정면 30초 성능", "start": "same-frame"},
+    "s4": {"description": "신뢰도 기준 결정: 흑백 입력의 점수 분포, 자세 변화, 빈 화면 검증", "start": "score-issue"},
+    "s5": {"description": "결론: 바뀐 기본값, 한계와 다음 단계", "start": "decision"}
+  },
+  "faces": {
+    "ibm-plex-sans-kr": {"family": "IBM Plex Sans KR", "href": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap"},
+    "ibm-plex-mono": {"family": "IBM Plex Mono", "href": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap"}
+  },
+  "designSystems": []
+}

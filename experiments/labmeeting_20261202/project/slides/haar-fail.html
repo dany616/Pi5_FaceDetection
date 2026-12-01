@@ -1,0 +1,24 @@
+<section id="haar-fail" data-transition="fade">
+<div class="head">
+<p class="eyebrow">HAAR CASCADE · EXP01–02</p>
+<h2>Haar 기본값의 실패</h2>
+</div>
+<div class="row">
+<div class="card rise" style="flex:1; --i:0">
+<p class="tag warn">EXP01 · 올려다보는 각도</p>
+<p class="num bad">0%</p>
+<p class="cap">0/289 프레임 (10초, 28.8 fps)<br>모델 2종 × 전처리 3종 × minNeighbors 2종도 모두 0/30</p>
+</div>
+<div class="card rise" style="flex:1; --i:1">
+<p class="tag warn">EXP02 · 각도 조정 후 정면</p>
+<p class="num bad">2%</p>
+<p class="cap">5/293 프레임 (10초, 29.2 fps)<br>정면을 봐도 거의 검출하지 못함</p>
+</div>
+</div>
+<div class="note rise" style="--i:2">
+<h3>판단</h3>
+<p class="note-text">파이프라인과 속도(약 29 fps)는 정상이고 문제는 검출기입니다. 정면 전용 모델이라 각도에 약하고, 실내 조명의 흑백 영상에서 얼굴 대비가 낮은 것으로 추정 → 전처리와 파라미터 탐색 (EXP03)</p>
+</div>
+<div class="foot"><p class="foot-src">EXP01, EXP02 (Haar frontalface_default, sf 1.1, minN 5) · 초기 실험이라 이미지는 재부팅으로 유실</p><p class="foot-pg"></p></div>
+<aside>처음에는 OpenCV 기본 Haar Cascade와 기본 파라미터(scaleFactor 1.1, minNeighbors 5)로 시작했습니다. 첫 실험은 카메라가 아래에서 올려다보는 각도였고 289프레임 중 하나도 못 잡았습니다. 이때 모델 2종, 전처리 3종, minNeighbors 2종을 바꿔봐도 전부 0이었습니다. 카메라를 정면으로 고쳐도 2%였습니다. fps는 29 정도로 정상이라 파이프라인 문제는 아니고, 검출기가 이 영상 조건에 맞지 않는다고 판단했습니다. 이 두 실험은 기록 도구를 만들기 전이라, 재부팅 때 이미지가 지워져 수치만 남았습니다.</aside>
+</section>

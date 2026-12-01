@@ -1,0 +1,22 @@
+<section id="timeline" class="alt" data-transition="fade">
+<div class="head">
+<p class="eyebrow">실험 개요</p>
+<h2>실험 11건 요약</h2>
+</div>
+<table class="tbl">
+<tr><th style="width:11%">ID</th><th style="width:25%">검출기 · 설정</th><th style="width:26%">조건</th><th style="width:38%">결과</th></tr>
+<tr><td>EXP01</td><td>Haar 기본값</td><td>올려다보는 각도, 10초</td><td>검출 0%</td></tr>
+<tr><td>EXP02</td><td>Haar 기본값</td><td>정면, 10초</td><td>검출 2%</td></tr>
+<tr><td>EXP03</td><td>Haar 18개 조합</td><td>정면 60프레임, 오프라인</td><td>CLAHE + minN 3 선정 (49/60, 28ms)</td></tr>
+<tr><td>EXP04</td><td>Haar + CLAHE + minN 3</td><td>미리보기 30초</td><td>70%, 정면 구간 95%</td></tr>
+<tr><td>EXP05</td><td>Haar + CLAHE + minN 3</td><td>기록 도구 점검, 15초</td><td>7% (실행 중 고개 숙임)</td></tr>
+<tr><td>EXP06</td><td>Haar + CLAHE + minN 3</td><td>정면 30초</td><td>실제 얼굴 63%, 옷 무늬 오검출 9%</td></tr>
+<tr class="yn"><td>EXP07</td><td>Haar vs YuNet</td><td>같은 프레임 6장, 오프라인</td><td>Haar 4/6, YuNet 6/6</td></tr>
+<tr class="yn"><td>EXP08</td><td>YuNet, 기준 0.9</td><td>정면 30초</td><td>99%, 오검출 0</td></tr>
+<tr class="yn"><td>EXP09</td><td>YuNet, 기준 0.7</td><td>정면 30초</td><td>100%, 신뢰도 0.913–0.928</td></tr>
+<tr class="yn"><td>EXP10</td><td>YuNet, 기준 0.5</td><td>자세 변화 30초</td><td>100%, 최저 신뢰도 0.624</td></tr>
+<tr class="yn"><td>EXP11</td><td>YuNet, 기준 0.3</td><td>빈 화면 30초</td><td>신뢰도 0.5 이상 오검출 0건</td></tr>
+</table>
+<div class="foot"><p class="foot-src">전체 기록: experiments/README.md · 파란 줄은 YuNet 실험</p><p class="foot-pg"></p></div>
+<aside>전체 흐름을 먼저 보여드리겠습니다. 위쪽 여섯 건은 Haar Cascade, 아래 파란 줄 다섯 건은 YuNet 실험입니다. Haar는 기본값에서 거의 못 잡았고(EXP01, 02), 파라미터 탐색으로 CLAHE + minNeighbors 3을 골랐지만(EXP03) 정식 실험에서 63%에 옷 무늬 오검출이 나왔습니다(EXP06). 같은 프레임으로 YuNet과 비교한 뒤(EXP07) YuNet으로 넘어갔고, 정면, 자세 변화, 빈 화면 실험으로 신뢰도 기준을 정했습니다. 참고로 EXP11의 기준 0.3은 낮은 점수의 오검출까지 기록하려고 일부러 낮춘 값입니다.</aside>
+</section>

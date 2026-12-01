@@ -1,0 +1,17 @@
+{
+  "id": "EXP08",
+  "tag": "yunet-s0.9",
+  "started": "2026-12-01 20:34",
+  "note": "YuNet 정식 실험, 정면 착석 (EXP06과 같은 조건)",
+  "detector": "yunet_2023mar",
+  "score": 0.9,
+  "nms": 0.3,
+  "size": [
+    640,
+    400
+  ],
+  "clahe": false,
+  "duration": 30.0,
+  "show": true,
+  "screenshot_at": 10.0
+}

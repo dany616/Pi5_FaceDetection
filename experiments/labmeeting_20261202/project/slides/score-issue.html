@@ -1,0 +1,32 @@
+<section id="score-issue" data-transition="fade">
+<div class="head">
+<p class="eyebrow">신뢰도 기준 · EXP08–10</p>
+<h2>흑백 입력의 신뢰도 문제</h2>
+</div>
+<p class="lead">흑백 프레임을 3채널로 복제해 넣은 YuNet은 정면에서도 신뢰도가 <b class="ink">0.89–0.94</b>에 몰려, OpenCV 기본 기준 0.9에 바로 걸쳐 있습니다.</p>
+<div style="display:flex; flex-direction:column; gap:20px">
+<div class="rng">
+<div class="rng-lab"><p class="rng-name">EXP08 · 정면 30초</p><p class="rng-val">0.904–0.927</p></div>
+<div class="rng-host"><div class="rng-base"></div><div class="rng-bar" style="left:912px; width:69px"></div><div class="rng-mark"></div></div>
+</div>
+<div class="rng">
+<div class="rng-lab"><p class="rng-name">EXP09 · 정면 30초</p><p class="rng-val">0.913–0.928</p></div>
+<div class="rng-host"><div class="rng-base"></div><div class="rng-bar" style="left:939px; width:45px"></div><div class="rng-mark"></div></div>
+</div>
+<div class="rng">
+<div class="rng-lab"><p class="rng-name">추가 1인 · 정면 30초</p><p class="rng-val">0.885–0.941 (임시 확인)</p></div>
+<div class="rng-host"><div class="rng-base"></div><div class="rng-bar" style="left:855px; width:168px"></div><div class="rng-mark"></div></div>
+</div>
+<div class="rng">
+<div class="rng-lab"><p class="rng-name">EXP10 · 자세 변화 30초</p><p class="rng-val">0.624–0.930</p></div>
+<div class="rng-host"><div class="rng-base"></div><div class="rng-bar" style="left:72px; width:918px"></div><div class="rng-mark"></div></div>
+</div>
+<div class="rng">
+<div class="rng-lab"><p class="rng-val">신뢰도 →</p></div>
+<div class="rng-host" style="height:28px"><p class="tick" style="left:0px; text-align:left">0.6</p><p class="tick" style="left:260px">0.7</p><p class="tick" style="left:560px">0.8</p><p class="tick" style="left:860px; color:#8F470B">0.9</p><p class="tick" style="left:1120px; text-align:right">1.0</p></div>
+</div>
+</div>
+<p class="small">주황 세로선: OpenCV 기본 기준 0.9 · EXP08 마지막 0.4초 미검출은 점수가 0.9 아래로 내려간 것으로 추정<br>점수가 낮은 원인은 흑백 입력으로 추정 (컬러 입력과의 비교는 하지 않음) · 추가 1인은 이미지 없이 로그만 확인</p>
+<div class="foot"><p class="foot-src">EXP08, EXP09, EXP10 · 추가 1인 30초 미리보기 (기록 미보관)</p><p class="foot-pg"></p></div>
+<aside>YuNet으로 바꾸고 나서 신뢰도 분포를 보니 문제가 하나 있었습니다. 정면에서도 점수가 0.89에서 0.94 사이에 몰려 있어서, OpenCV 기본 기준인 0.9에 거의 붙어 있습니다. EXP08 마지막에 0.4초 끊긴 것도 점수가 0.9 아래로 잠깐 떨어진 것으로 보입니다. 다른 분 한 명을 30초 미리보기로 확인했을 때도 최저 0.885로 0.9 아래가 나왔습니다. 이분은 이미지를 남기지 않고 로그만 봤습니다. 그리고 자세를 바꾸면, 아래 줄처럼 0.62까지 내려갑니다. 흑백을 3채널로 복제해서 넣기 때문에 점수가 낮게 나오는 것으로 추정하지만, 컬러 카메라와 직접 비교하지는 않았습니다.</aside>
+</section>

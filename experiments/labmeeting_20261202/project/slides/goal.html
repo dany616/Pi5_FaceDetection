@@ -1,0 +1,22 @@
+<section id="goal" data-transition="fade">
+<div class="head">
+<p class="eyebrow">배경 · 목표</p>
+<h2>목표와 시스템 구성</h2>
+</div>
+<p class="lead">카메라 영상에서 <b class="ink">가장 큰 얼굴 하나</b>를 찾아, 그 중심 좌표 (cx, cy)와 화면 중앙 기준 오프셋 (dx, dy)을 프레임마다 출력합니다.</p>
+<div class="pipe">
+<div class="step rise" style="--i:0"><h3>OV9281 카메라</h3><p class="cap">1MP 모노 센서, 글로벌 셔터</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step rise" style="--i:1"><h3>640×400 캡처</h3><p class="cap">YUV420에서 Y 채널만 사용 (색 변환 없음)</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step key rise" style="--i:2"><h3>얼굴 검출</h3><p class="cap">Haar Cascade → YuNet (오늘의 주제)</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step rise" style="--i:3"><h3>가장 큰 얼굴 선택</h3><p class="cap">면적 w×h가 최대인 박스 하나</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step rise" style="--i:4"><h3>좌표 출력</h3><p class="cap">center, offset, fps를 콘솔과 화면에</p></div>
+</div>
+<p class="code">center=(cx,cy) offset=(dx,dy) fps=N.N</p>
+<p class="small">좌표계: 왼쪽 위가 (0,0), dx&gt;0은 오른쪽, dy&gt;0은 아래쪽, 화면 중앙은 (320,200)<br>Raspberry Pi 5 (Bookworm) · Picamera2 · OpenCV 4.10 (apt 설치) · 대부분 SSH 헤드리스로 운용</p>
+<div class="foot"><p class="foot-src">설계 기준: 프로젝트 설계 문서 (CLAUDE.md)</p><p class="foot-pg"></p></div>
+<aside>시스템은 단순합니다. OV9281은 1MP 모노 글로벌 셔터 센서이고, 640×400으로 받아서 YUV420의 Y 채널만 잘라 흑백 영상으로 씁니다. 색 변환이 없으니 그만큼 빠릅니다. 검출된 얼굴이 여러 개면 면적이 가장 큰 얼굴 하나만 쓰고, 그 중심과 화면 중앙(320,200)의 차이를 offset으로 출력합니다. 이 offset이 나중에 팬·틸트 서보 추적의 입력이 됩니다. 오늘 이야기의 핵심은 가운데 '얼굴 검출' 단계를 무엇으로, 어떤 기준으로 할지입니다.</aside>
+</section>

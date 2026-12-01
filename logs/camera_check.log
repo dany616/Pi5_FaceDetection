@@ -1,0 +1,350 @@
+==================================================
+점검 시각: 2026-09-30 22:30:27   가동 시간: up 2 minutes
+==================================================
+[1] config.txt 카메라 설정
+    17:camera_auto_detect=0
+    55:dtoverlay=ov9281,cam1
+    → 설정 포트: cam1
+[2] 커널 드라이버 로그 (ov9282)
+    [    3.920088] ov9282 11-0060: fail to write MIPI_CTRL00
+    [    3.920108] ov9282 11-0060: failed to power-on the sensor
+    [    3.925174] rp1-cfe 1f00128000.csi: found subdevice /axi/pcie@1000120000/rp1/i2c@80000/ov9281@60
+    [    3.935151] ov9282 11-0060: probe with driver ov9282 failed with error -5
+[3] rpicam-hello --list-cameras
+    No cameras available!
+[진단]
+    ❌ 드라이버는 로드됐지만 센서가 I2C에 응답하지 않음 (error -5)
+       → 전원 끈 상태에서 케이블 방향/잠금/22핀 여부, 포트(cam1) 일치 확인
+
+==================================================
+점검 시각: 2026-09-30 22:34:37   가동 시간: up 0 minutes
+==================================================
+[1] config.txt 카메라 설정
+    17:camera_auto_detect=0
+    55:dtoverlay=ov9281,cam1
+    → 설정 포트: cam1
+[2] 커널 드라이버 로그 (ov9282)
+    [    3.883246] rp1-cfe 1f00128000.csi: found subdevice /axi/pcie@1000120000/rp1/i2c@80000/ov9281@60
+    [    3.970835] ov9282 11-0060: fail to write MIPI_CTRL00
+    [    3.970858] ov9282 11-0060: failed to power-on the sensor
+    [    3.970974] ov9282 11-0060: probe with driver ov9282 failed with error -5
+[3] rpicam-hello --list-cameras
+    No cameras available!
+[진단]
+    ❌ 드라이버는 로드됐지만 센서가 I2C에 응답하지 않음 (error -5)
+       → 전원 끈 상태에서 케이블 방향/잠금/22핀 여부, 포트(cam1) 일치 확인
+
+==================================================
+점검 시각: 2026-09-30 22:39:30   가동 시간: up 0 minutes
+==================================================
+[1] config.txt 카메라 설정
+    17:camera_auto_detect=0
+    55:dtoverlay=ov9281,cam0
+    → 설정 포트: cam0
+[2] 커널 드라이버 로그 (ov9282)
+    [    4.202922] rp1-cfe 1f00110000.csi: found subdevice /axi/pcie@1000120000/rp1/i2c@88000/ov9281@60
+    [    4.203304] ov9282 10-0060: fail to write MIPI_CTRL00
+    [    4.203337] ov9282 10-0060: failed to power-on the sensor
+    [    4.204792] ov9282 10-0060: probe with driver ov9282 failed with error -5
+[3] rpicam-hello --list-cameras
+    No cameras available!
+[진단]
+    ❌ 드라이버는 로드됐지만 센서가 I2C에 응답하지 않음 (error -5)
+       → 전원 끈 상태에서 케이블 방향/잠금/22핀 여부, 포트(cam0) 일치 확인
+
+==================================================
+점검 시각: 2026-09-30 22:41:08   가동 시간: up 2 minutes
+==================================================
+[1] config.txt 카메라 설정
+    17:camera_auto_detect=0
+    55:dtoverlay=ov9281,cam0
+    → 설정 포트: cam0
+[2] 커널 드라이버 로그 (ov9282)
+    [    4.202922] rp1-cfe 1f00110000.csi: found subdevice /axi/pcie@1000120000/rp1/i2c@88000/ov9281@60
+    [    4.203304] ov9282 10-0060: fail to write MIPI_CTRL00
+    [    4.203337] ov9282 10-0060: failed to power-on the sensor
+    [    4.204792] ov9282 10-0060: probe with driver ov9282 failed with error -5
+[3] rpicam-hello --list-cameras
+    No cameras available!
+[진단]
+    ❌ 드라이버는 로드됐지만 센서가 I2C에 응답하지 않음 (error -5)
+       → 전원 끈 상태에서 케이블 방향/잠금/22핀 여부, 포트(cam0) 일치 확인
+
+==================================================
+점검 시각: 2026-09-30 22:53:29   가동 시간: up 0 minutes
+==================================================
+[1] config.txt 카메라 설정
+    17:camera_auto_detect=0
+    55:dtoverlay=ov9281,cam0
+    → 설정 포트: cam0
+[2] 커널 드라이버 로그 (ov9282)
+    [    3.909972] rp1-cfe 1f00110000.csi: found subdevice /axi/pcie@1000120000/rp1/i2c@88000/ov9281@60
+    [    3.912295] ov9282 10-0060: fail to write MIPI_CTRL00
+    [    3.912319] ov9282 10-0060: failed to power-on the sensor
+    [    3.912468] ov9282 10-0060: probe with driver ov9282 failed with error -5
+[3] rpicam-hello --list-cameras
+    No cameras available!
+[진단]
+    ❌ 드라이버는 로드됐지만 센서가 I2C에 응답하지 않음 (error -5)
+       → 전원 끈 상태에서 케이블 방향/잠금/22핀 여부, 포트(cam0) 일치 확인
+
+==================================================
+점검 시각: 2026-09-30 22:53:35   가동 시간: up 0 minutes
+==================================================
+[1] config.txt 카메라 설정
+    17:camera_auto_detect=0
+    55:dtoverlay=ov9281,cam0
+    → 설정 포트: cam0
+[2] 커널 드라이버 로그 (ov9282)
+    [    3.909972] rp1-cfe 1f00110000.csi: found subdevice /axi/pcie@1000120000/rp1/i2c@88000/ov9281@60
+    [    3.912295] ov9282 10-0060: fail to write MIPI_CTRL00
+    [    3.912319] ov9282 10-0060: failed to power-on the sensor
+    [    3.912468] ov9282 10-0060: probe with driver ov9282 failed with error -5
+[3] rpicam-hello --list-cameras
+    No cameras available!
+[진단]
+    ❌ 드라이버는 로드됐지만 센서가 I2C에 응답하지 않음 (error -5)
+       → 전원 끈 상태에서 케이블 방향/잠금/22핀 여부, 포트(cam0) 일치 확인
+
+==================================================
+점검 시각: 2026-09-30 23:02:02   가동 시간: up 0 minutes
+==================================================
+[1] config.txt 카메라 설정
+    17:camera_auto_detect=0
+    55:dtoverlay=ov9281,cam0
+    → 설정 포트: cam0
+[2] 커널 드라이버 로그 (ov9282)
+    [    3.955298] ov9282 10-0060: fail to write MIPI_CTRL00
+    [    3.955330] ov9282 10-0060: failed to power-on the sensor
+    [    3.960133] rp1-cfe 1f00110000.csi: found subdevice /axi/pcie@1000120000/rp1/i2c@88000/ov9281@60
+    [    3.987597] ov9282 10-0060: probe with driver ov9282 failed with error -5
+[3] rpicam-hello --list-cameras
+    No cameras available!
+[진단]
+    ❌ 드라이버는 로드됐지만 센서가 I2C에 응답하지 않음 (error -5)
+       → 전원 끈 상태에서 케이블 방향/잠금/22핀 여부, 포트(cam0) 일치 확인
+
+==================================================
+점검 시각: 2026-09-30 23:15:05   가동 시간: up 0 minutes
+==================================================
+[1] config.txt 카메라 설정
+    17:camera_auto_detect=0
+    55:dtoverlay=ov9281,cam0,arducam
+    → 설정 포트: cam0
+[2] 커널 드라이버 로그 (ov9282)
+    [    3.938312] ov9282 10-0060: fail to write MIPI_CTRL00
+    [    3.938331] ov9282 10-0060: failed to power-on the sensor
+    [    3.938475] ov9282 10-0060: probe with driver ov9282 failed with error -5
+    [    3.943166] rp1-cfe 1f00110000.csi: found subdevice /axi/pcie@1000120000/rp1/i2c@88000/ov9281@60
+[3] rpicam-hello --list-cameras
+    No cameras available!
+[진단]
+    ❌ 드라이버는 로드됐지만 센서가 I2C에 응답하지 않음 (error -5)
+       → 전원 끈 상태에서 케이블 방향/잠금/22핀 여부, 포트(cam0) 일치 확인
+
+==================================================
+점검 시각: 2026-09-30 23:16:12   가동 시간: up 2 minutes
+==================================================
+[1] config.txt 카메라 설정
+    17:camera_auto_detect=0
+    55:dtoverlay=ov9281,cam0,arducam
+    → 설정 포트: cam0
+[2] 커널 드라이버 로그 (ov9282)
+    [    3.938312] ov9282 10-0060: fail to write MIPI_CTRL00
+    [    3.938331] ov9282 10-0060: failed to power-on the sensor
+    [    3.938475] ov9282 10-0060: probe with driver ov9282 failed with error -5
+    [    3.943166] rp1-cfe 1f00110000.csi: found subdevice /axi/pcie@1000120000/rp1/i2c@88000/ov9281@60
+[3] rpicam-hello --list-cameras
+    No cameras available!
+[진단]
+    ❌ 드라이버는 로드됐지만 센서가 I2C에 응답하지 않음 (error -5)
+       → 전원 끈 상태에서 케이블 방향/잠금/22핀 여부, 포트(cam0) 일치 확인
+
+==================================================
+점검 시각: 2026-12-01 18:40:07   가동 시간: up 4 minutes
+==================================================
+[1] config.txt 카메라 설정
+    17:camera_auto_detect=0
+    55:dtoverlay=ov9281,cam0,arducam
+    → 설정 포트: cam0
+[2] 커널 드라이버 로그 (ov9282)
+    [    2.836611] rp1-cfe 1f00110000.csi: found subdevice /axi/pcie@1000120000/rp1/i2c@88000/ov9281@60
+    [    2.850720] ov9282 10-0060: fail to write MIPI_CTRL00
+    [    2.850746] ov9282 10-0060: failed to power-on the sensor
+    [    2.851262] ov9282 10-0060: probe with driver ov9282 failed with error -5
+[3] rpicam-hello --list-cameras
+    No cameras available!
+[진단]
+    ❌ 드라이버는 로드됐지만 센서가 I2C에 응답하지 않음 (error -5)
+       → 전원 끈 상태에서 케이블 방향/잠금/22핀 여부, 포트(cam0) 일치 확인
+
+==================================================
+점검 시각: 2026-12-01 18:42:57   가동 시간: up 7 minutes
+==================================================
+[1] config.txt 카메라 설정
+    17:camera_auto_detect=0
+    55:dtoverlay=ov9281,cam0,arducam
+    → 설정 포트: cam0
+[2] 커널 드라이버 로그 (ov9282)
+    [    2.836611] rp1-cfe 1f00110000.csi: found subdevice /axi/pcie@1000120000/rp1/i2c@88000/ov9281@60
+    [    2.850720] ov9282 10-0060: fail to write MIPI_CTRL00
+    [    2.850746] ov9282 10-0060: failed to power-on the sensor
+    [    2.851262] ov9282 10-0060: probe with driver ov9282 failed with error -5
+[3] rpicam-hello --list-cameras
+    No cameras available!
+[진단]
+    ❌ 드라이버는 로드됐지만 센서가 I2C에 응답하지 않음 (error -5)
+       → 전원 끈 상태에서 케이블 방향/잠금/22핀 여부, 포트(cam0) 일치 확인
+
+==================================================
+점검 시각: 2026-12-01 18:45:05   가동 시간: up 9 minutes
+==================================================
+[1] config.txt 카메라 설정
+    17:camera_auto_detect=0
+    55:dtoverlay=ov9281,cam0,arducam
+[2-cam0] 포트 cam0 (I2C 노드 i2c@88000)
+    오버레이     : 설정됨
+    I2C 버스     : i2c-10
+    드라이버 로그:
+        [    2.850720] ov9282 10-0060: fail to write MIPI_CTRL00
+        [    2.850746] ov9282 10-0060: failed to power-on the sensor
+        [    2.851262] ov9282 10-0060: probe with driver ov9282 failed with error -5
+    드라이버 바인딩: 실패/없음
+    libcamera 인식: 아니오
+[2-cam1] 포트 cam1 (I2C 노드 i2c@80000)
+    오버레이     : 없음
+    I2C 버스     : 비활성
+    드라이버 로그: (없음)
+    드라이버 바인딩: 실패/없음
+    libcamera 인식: 아니오
+[3] rpicam-hello --list-cameras
+    No cameras available!
+[진단]
+    cam0: ❌ 센서가 I2C에 응답하지 않음 (error -5) → 이 포트에 카메라 미연결 또는 케이블 불량
+    cam1: ⏭️  점검 불가: config.txt에 dtoverlay=ov9281,cam1 없음
+    → 두 포트 모두 실패하면: 전원 끈 상태에서 케이블 방향/잠금/22핀 여부, 케이블 교체 확인
+
+==================================================
+점검 시각: 2026-12-01 19:04:33   가동 시간: up 2 minutes
+==================================================
+[1] config.txt 카메라 설정
+    17:camera_auto_detect=0
+    55:dtoverlay=ov9281,cam0,arducam
+[2-cam0] 포트 cam0 (I2C 노드 i2c@88000)
+    오버레이     : 설정됨
+    I2C 버스     : i2c-10
+    드라이버 로그:
+        [    3.779160] ov9282 10-0060: fail to write MIPI_CTRL00
+        [    3.779183] ov9282 10-0060: failed to power-on the sensor
+        [    3.796519] ov9282 10-0060: probe with driver ov9282 failed with error -5
+    드라이버 바인딩: 실패/없음
+    libcamera 인식: 아니오
+[2-cam1] 포트 cam1 (I2C 노드 i2c@80000)
+    오버레이     : 없음
+    I2C 버스     : 비활성
+    드라이버 로그: (없음)
+    드라이버 바인딩: 실패/없음
+    libcamera 인식: 아니오
+[3] rpicam-hello --list-cameras
+    No cameras available!
+[진단]
+    cam0: ❌ 센서가 I2C에 응답하지 않음 (error -5) → 이 포트에 카메라 미연결 또는 케이블 불량
+    cam1: ⏭️  점검 불가: config.txt에 dtoverlay=ov9281,cam1 없음
+    → 두 포트 모두 실패하면: 전원 끈 상태에서 케이블 방향/잠금/22핀 여부, 케이블 교체 확인
+
+==================================================
+점검 시각: 2026-12-01 19:13:39   가동 시간: up 1 minute
+==================================================
+[1] config.txt 카메라 설정
+    17:camera_auto_detect=0
+    55:dtoverlay=ov9281,cam0,arducam
+    56:dtoverlay=ov9281,cam1,arducam
+[2-cam0] 포트 cam0 (I2C 노드 i2c@88000)
+    오버레이     : 설정됨
+    I2C 버스     : i2c-10
+    드라이버 로그:
+        [    3.801958] ov9282 10-0060: fail to write MIPI_CTRL00
+        [    3.801973] ov9282 10-0060: failed to power-on the sensor
+        [    3.825991] ov9282 10-0060: probe with driver ov9282 failed with error -5
+    드라이버 바인딩: 실패/없음
+    libcamera 인식: 아니오
+[2-cam1] 포트 cam1 (I2C 노드 i2c@80000)
+    오버레이     : 설정됨
+    I2C 버스     : i2c-11
+    드라이버 로그:
+        [    3.738325] ov9282 11-0060: fail to write MIPI_CTRL00
+        [    3.738347] ov9282 11-0060: failed to power-on the sensor
+        [    3.776295] ov9282 11-0060: probe with driver ov9282 failed with error -5
+    드라이버 바인딩: 실패/없음
+    libcamera 인식: 아니오
+[3] rpicam-hello --list-cameras
+    No cameras available!
+[진단]
+    cam0: ❌ 센서가 I2C에 응답하지 않음 (error -5) → 이 포트에 카메라 미연결 또는 케이블 불량
+    cam1: ❌ 센서가 I2C에 응답하지 않음 (error -5) → 이 포트에 카메라 미연결 또는 케이블 불량
+    → 두 포트 모두 실패하면: 전원 끈 상태에서 케이블 방향/잠금/22핀 여부, 케이블 교체 확인
+
+==================================================
+점검 시각: 2026-12-01 19:17:31   가동 시간: up 1 minute
+==================================================
+[1] config.txt 카메라 설정
+    17:camera_auto_detect=0
+    55:dtoverlay=ov9281,cam0,arducam
+    56:dtoverlay=ov9281,cam1,arducam
+[2-cam0] 포트 cam0 (I2C 노드 i2c@88000)
+    오버레이     : 설정됨
+    I2C 버스     : i2c-10
+    드라이버 로그:
+        [    3.854335] ov9282 10-0060: fail to write MIPI_CTRL00
+        [    3.854356] ov9282 10-0060: failed to power-on the sensor
+        [    3.854932] ov9282 10-0060: probe with driver ov9282 failed with error -5
+    드라이버 바인딩: 실패/없음
+    libcamera 인식: 아니오
+[2-cam1] 포트 cam1 (I2C 노드 i2c@80000)
+    오버레이     : 설정됨
+    I2C 버스     : i2c-11
+    드라이버 로그:
+        [    3.829365] ov9282 11-0060: fail to write MIPI_CTRL00
+        [    3.829403] ov9282 11-0060: failed to power-on the sensor
+        [    3.829873] ov9282 11-0060: probe with driver ov9282 failed with error -5
+    드라이버 바인딩: 실패/없음
+    libcamera 인식: 아니오
+[3] rpicam-hello --list-cameras
+    No cameras available!
+[진단]
+    cam0: ❌ 센서가 I2C에 응답하지 않음 (error -5) → 이 포트에 카메라 미연결 또는 케이블 불량
+    cam1: ❌ 센서가 I2C에 응답하지 않음 (error -5) → 이 포트에 카메라 미연결 또는 케이블 불량
+    → 두 포트 모두 실패하면: 전원 끈 상태에서 케이블 방향/잠금/22핀 여부, 케이블 교체 확인
+
+==================================================
+점검 시각: 2026-12-01 19:23:24   가동 시간: up 0 minutes
+==================================================
+[1] config.txt 카메라 설정
+    17:camera_auto_detect=0
+    55:dtoverlay=ov9281,cam0,arducam
+    56:dtoverlay=ov9281,cam1,arducam
+[2-cam0] 포트 cam0 (I2C 노드 i2c@88000)
+    오버레이     : 설정됨
+    I2C 버스     : i2c-10
+    드라이버 로그:
+        [    3.878359] ov9282 10-0060: fail to write MIPI_CTRL00
+        [    3.878632] ov9282 10-0060: failed to power-on the sensor
+        [    3.879126] ov9282 10-0060: probe with driver ov9282 failed with error -5
+    드라이버 바인딩: 실패/없음
+    libcamera 인식: 아니오
+[2-cam1] 포트 cam1 (I2C 노드 i2c@80000)
+    오버레이     : 설정됨
+    I2C 버스     : i2c-11
+    드라이버 로그:
+        [    3.850377] ov9282 11-0060: fail to write MIPI_CTRL00
+        [    3.850394] ov9282 11-0060: failed to power-on the sensor
+        [    3.850742] ov9282 11-0060: probe with driver ov9282 failed with error -5
+    드라이버 바인딩: 실패/없음
+    libcamera 인식: 아니오
+[3] rpicam-hello --list-cameras
+    No cameras available!
+[진단]
+    cam0: ❌ 센서가 I2C에 응답하지 않음 (error -5) → 이 포트에 카메라 미연결 또는 케이블 불량
+    cam1: ❌ 센서가 I2C에 응답하지 않음 (error -5) → 이 포트에 카메라 미연결 또는 케이블 불량
+    → 두 포트 모두 실패하면: 전원 끈 상태에서 케이블 방향/잠금/22핀 여부, 케이블 교체 확인
+

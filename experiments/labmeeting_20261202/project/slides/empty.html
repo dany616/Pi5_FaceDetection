@@ -1,0 +1,19 @@
+<section id="empty" class="alt" data-transition="fade">
+<div class="head">
+<p class="eyebrow">신뢰도 기준 · EXP11</p>
+<h2>빈 화면 오검출 검증</h2>
+</div>
+<div class="row" style="gap:64px; align-items:flex-start">
+<div style="display:flex; flex-direction:column; gap:12px">
+<img class="shot" src="/_blob/3fceccae0939886fe2b04087e113582d" alt="사람이 없는 사무실 장면. 왼쪽 책상 위 물건 근처에 저점수 검출 위치를 노란 박스로 표시" style="width:720px; height:450px">
+<p class="shot-cap">노란 박스: 저점수 박스가 잡힌 위치 (t=18.5–21.6s)<br>로그의 중심 좌표로 그린 대략적 영역</p>
+</div>
+<div style="flex:1; display:flex; flex-direction:column; gap:28px">
+<div class="card rise" style="--i:0"><p class="val good">0건</p><p class="cap">신뢰도 0.5 이상 오검출 (빈 화면 703프레임, 30초)</p></div>
+<div class="card rise" style="--i:1"><p class="val">5프레임</p><p class="cap">0.3–0.5 사이 저점수 박스, 신뢰도 0.300–0.380. 책상 위 물건(휴지, 병) 부근</p></div>
+<p class="small">방법: 처음 5초는 모니터 안내에 따라 자리를 비우는 시간으로 제외하고, 기준을 0.3까지 낮춰 낮은 점수의 박스까지 기록</p>
+</div>
+</div>
+<div class="foot"><p class="foot-src">EXP11 (YuNet, 기준 0.3으로 기록, 35초 중 마지막 30초 분석)</p><p class="foot-pg"></p></div>
+<aside>기준을 낮추면 걱정되는 건 오검출입니다. 그래서 사람이 없는 화면을 30초 찍었습니다. 처음 5초는 모니터에 '자리를 비워주세요' 안내를 띄우고 분석에서 뺐고, 기준을 0.3까지 낮춰서 점수가 낮은 박스도 다 기록했습니다. 결과적으로 0.5 이상은 한 번도 없었습니다. 0.3에서 0.38 사이 박스가 5프레임 잡혔는데 위치는 왼쪽 책상 위 휴지와 병 근처였습니다. 박스 크기는 로그에 남지 않아서, 사진의 노란 박스는 중심 좌표 기준으로 대략 그린 영역입니다.</aside>
+</section>

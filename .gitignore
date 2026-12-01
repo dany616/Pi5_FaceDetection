@@ -1,0 +1,10 @@
+# 파이썬 캐시, 가상환경
+__pycache__/
+*.pyc
+venv/
+
+# 실험 이미지와 스크린샷은 공개 저장소에 올리지 않고 Pi에만 보관한다
+# (얼굴 사진, 원본 프레임, 데스크톱 스크린샷 포함)
+experiments/**/*.jpg
+experiments/**/*.jpeg
+experiments/**/*.png

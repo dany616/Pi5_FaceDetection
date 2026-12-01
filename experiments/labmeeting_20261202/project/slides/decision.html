@@ -1,0 +1,33 @@
+<section id="decision" data-transition="fade">
+<div class="head">
+<p class="eyebrow">결론</p>
+<h2>결정: YuNet, 신뢰도 기준 0.5</h2>
+</div>
+<div class="nl-host">
+<p class="nl-lab" style="left:0px; top:0px; width:600px; color:#8F470B; font-weight:700">빈 화면 오검출 0.30–0.38 (EXP11)</p>
+<p class="nl-lab" style="left:770px; top:0px; width:890px; color:#2A62BC; font-weight:700">실제 얼굴 0.624–0.941 (EXP08–10, 추가 1인)</p>
+<div style="position:absolute; left:0px; top:73px; width:1664px; height:2px; background:#D6D1C6"></div>
+<div style="position:absolute; left:0px; top:60px; width:190px; height:28px; border-radius:6px; background:#D9822B"></div>
+<div style="position:absolute; left:770px; top:60px; width:754px; height:28px; border-radius:6px; background:#2A62BC"></div>
+<div style="position:absolute; left:1425px; top:48px; width:3px; height:52px; background:#5E6673"></div>
+<div style="position:absolute; left:473px; top:36px; width:5px; height:124px; background:#14202B"></div>
+<p class="nl-lab" style="left:200px; top:100px; width:260px; color:#4A5563; text-align:center">↔ 여유 0.12</p>
+<p class="nl-lab" style="left:490px; top:100px; width:270px; color:#4A5563; text-align:center">↔ 여유 0.12</p>
+<p class="nl-lab" style="left:375px; top:168px; width:200px; color:#14202B; font-weight:700; text-align:center">새 기준 0.5</p>
+<p class="nl-lab" style="left:1327px; top:108px; width:200px; color:#5E6673; text-align:center">기존 기준 0.9</p>
+<p class="tick" style="left:0px; top:226px; text-align:left">0.3</p>
+<p class="tick" style="left:198px; top:226px">0.4</p>
+<p class="tick" style="left:673px; top:226px">0.6</p>
+<p class="tick" style="left:911px; top:226px">0.7</p>
+<p class="tick" style="left:1149px; top:226px">0.8</p>
+<p class="tick" style="left:1584px; top:226px; text-align:right">1.0</p>
+</div>
+<div class="row">
+<div class="card rise" style="flex:1; --i:0"><h3>검출기: Haar → YuNet</h3><p class="cap">Haar는 --detector haar로 계속 사용 가능</p></div>
+<div class="card rise" style="flex:1; --i:1"><h3>신뢰도 기준: 0.9 → 0.5</h3><p class="cap">오검출 최고 0.38과 실제 얼굴 최저 0.624 사이, 양쪽 여유 약 0.12</p></div>
+<div class="card rise" style="flex:1; --i:2"><h3>출력 형식 유지</h3><p class="cap">center · offset · fps는 그대로, 뒤에 boxes와 score만 추가</p></div>
+</div>
+<p class="small">기본값 변경 후 10초 실행 테스트 통과 (12/2, 옵션 없음, 화면 표시 없음): 평균 27.6 fps, 검출 276/276, 신뢰도 0.929–0.941</p>
+<div class="foot"><p class="foot-src">EXP08–EXP11 · 변경 내용: face_center.py, CLAUDE.md, experiments/changelog</p><p class="foot-pg"></p></div>
+<aside>정리하면, 빈 화면에서 나온 가장 높은 오검출 점수는 0.38이고, 실제 얼굴에서 나온 가장 낮은 점수는 고개를 숙였을 때의 0.624입니다. 그 사이에 기준 0.5를 두면 양쪽으로 약 0.12씩 여유가 생깁니다. 그래서 기본 검출기를 YuNet으로, 신뢰도 기준을 0.5로 바꿨습니다. Haar는 옵션으로 남겨 두었고, 출력 형식은 기존과 호환되게 뒤에 박스 수와 신뢰도만 붙였습니다. 기본값을 바꾼 뒤 옵션 없이 10초 테스트도 돌려서, 에러 없이 평균 27.6fps로 276프레임 모두 검출되는 것을 확인했습니다.</aside>
+</section>

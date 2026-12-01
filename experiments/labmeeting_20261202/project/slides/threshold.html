@@ -1,0 +1,37 @@
+<section id="threshold" data-transition="fade">
+<div class="head">
+<p class="eyebrow">신뢰도 기준 · EXP10 사후 계산</p>
+<h2>기준값별 검출률</h2>
+</div>
+<p class="lead">EXP10 한 번의 촬영에서 기록한 프레임별 신뢰도로, 기준값만 바꿔 다시 계산했습니다.</p>
+<div class="heat">
+<p class="hh">동작</p>
+<p class="hh">0.9 (OpenCV 기본값)</p>
+<p class="hh">0.8</p>
+<p class="hh">0.7</p>
+<p class="hh">0.6</p>
+<p class="hr">정면 (3구간)</p>
+<div class="cell c50"><p class="cv">88%</p><p class="cf">290/329</p></div>
+<div class="cell c90"><p class="cv">99%</p><p class="cf">326/329</p></div>
+<div class="cell c100"><p class="cv">100%</p><p class="cf">329/329</p></div>
+<div class="cell c100"><p class="cv">100%</p><p class="cf">329/329</p></div>
+<p class="hr">고개 숙임</p>
+<div class="cell c0"><p class="cv">24%</p><p class="cf">27/114</p></div>
+<div class="cell c50"><p class="cv">54%</p><p class="cf">62/114</p></div>
+<div class="cell c50"><p class="cv">89%</p><p class="cf">102/114</p></div>
+<div class="cell c100"><p class="cv">100%</p><p class="cf">114/114</p></div>
+<p class="hr">왼쪽</p>
+<div class="cell c0"><p class="cv">39%</p><p class="cf">43/111</p></div>
+<div class="cell c100"><p class="cv">100%</p><p class="cf">111/111</p></div>
+<div class="cell c100"><p class="cv">100%</p><p class="cf">111/111</p></div>
+<div class="cell c100"><p class="cv">100%</p><p class="cf">111/111</p></div>
+<p class="hr">오른쪽</p>
+<div class="cell c0"><p class="cv">12%</p><p class="cf">14/113</p></div>
+<div class="cell c100"><p class="cv">100%</p><p class="cf">113/113</p></div>
+<div class="cell c100"><p class="cv">100%</p><p class="cf">113/113</p></div>
+<div class="cell c100"><p class="cv">100%</p><p class="cf">113/113</p></div>
+</div>
+<p class="small">색: 파랑 100% · 연파랑 90–99% · 연주황 50–89% · 주황 50% 미만<br>기본값 0.9로는 고개를 돌리거나 숙이면 대부분 놓치고, 고개 숙임까지 잡으려면 0.6 이하가 필요</p>
+<div class="foot"><p class="foot-src">EXP10 (기준 0.5로 촬영 후 사후 계산, 프레임마다 가장 큰 얼굴의 신뢰도 기준)</p><p class="foot-pg"></p></div>
+<aside>같은 동작을 기준값마다 똑같이 반복하기는 어렵기 때문에, 한 번 찍으면서 프레임마다 점수를 기록하고 기준값만 바꿔 다시 계산했습니다. OpenCV 기본값 0.9에서는 정면도 88%이고, 고개를 숙이면 24%, 오른쪽으로 돌리면 12%밖에 안 잡힙니다. 0.8이면 좌우 회전은 해결되지만 숙임은 54%입니다. 숙임까지 100%가 되려면 0.6 이하가 필요합니다. 다만 0.6은 이번 최저 점수 0.624와 여유가 거의 없어서, 다음 슬라이드의 빈 화면 실험으로 더 낮춰도 되는지를 확인했습니다. 이 계산은 프레임마다 가장 큰 얼굴의 점수로 했다는 점도 덧붙입니다.</aside>
+</section>

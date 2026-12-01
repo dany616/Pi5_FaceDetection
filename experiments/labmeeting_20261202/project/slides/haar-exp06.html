@@ -1,0 +1,19 @@
+<section id="haar-exp06" data-transition="fade">
+<div class="head">
+<p class="eyebrow">HAAR CASCADE · EXP06</p>
+<h2>CLAHE 튜닝의 한계</h2>
+</div>
+<div class="row" style="gap:64px">
+<div style="display:flex; flex-direction:column; gap:12px">
+<img class="shot" src="/_blob/a699832fb5cf7d57cad08bccc58847a5" alt="Haar 검출 성공 장면: 얼굴에 초록 박스, 중심 (314,170)" style="width:736px; height:460px">
+<p class="shot-cap"><b class="ink">t=10s 성공</b> · 얼굴 중심 (314,170)</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:12px">
+<img class="shot" src="/_blob/9e2e1fd860eb1e97c69d3ee0058315c2" alt="Haar 오검출 장면: 얼굴은 놓치고 후드티 가슴 무늬에 초록 박스, 중심 (244,286)" style="width:736px; height:460px">
+<p class="shot-cap"><b style="color:#8F470B">t=20s 오검출</b> · 얼굴은 놓치고 후드티 가슴 무늬 (244,286) 선택</p>
+</div>
+</div>
+<p class="lead">정면 30초, 823프레임 중 <b class="ink">실제 얼굴 63%</b> · <b style="color:#8F470B">옷 무늬 오검출 9%</b> · 최장 미검출 1.8초</p>
+<div class="foot"><p class="foot-src">EXP06 (Haar + CLAHE, sf 1.1, minN 3, 평균 27.4 fps)</p><p class="foot-pg"></p></div>
+<aside>EXP03에서 고른 설정으로 정면 30초 정식 실험을 했습니다. 겉으로는 72% 검출이었지만, 좌표를 확인해 보니 75프레임은 얼굴이 아니라 후드티 가슴의 로고와 줄무늬를 잡은 것이었습니다. 오른쪽 사진처럼 그 순간에는 얼굴을 놓치고 무늬만 잡혀서, '가장 큰 박스' 규칙으로도 걸러낼 수 없습니다. 실제 얼굴 검출률은 63%이고, 한 번 놓치면 최대 1.8초 동안 이어졌습니다. 이 좌표를 서보 추적에 쓰면 80px 이상 튀는 값이 섞이기 때문에, 파라미터만으로는 한계라고 보고 검출기를 바꾸기로 했습니다.</aside>
+</section>

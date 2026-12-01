@@ -1,0 +1,21 @@
+{
+  "id": "EXP05",
+  "tag": "clahe-minN3_recorder-test",
+  "started": "2026-12-01 20:27",
+  "note": "기록기 동작 확인, 정면",
+  "detector": "haar_frontalface_default",
+  "size": [
+    640,
+    400
+  ],
+  "clahe": true,
+  "scale_factor": 1.1,
+  "min_neighbors": 3,
+  "min_size": [
+    50,
+    50
+  ],
+  "duration": 15.0,
+  "show": true,
+  "screenshot_at": 7.5
+}

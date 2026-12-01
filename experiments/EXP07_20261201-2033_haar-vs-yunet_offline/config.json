@@ -1,0 +1,15 @@
+{
+  "id": "EXP07",
+  "type": "offline",
+  "source": "EXP06 raw frames (6)",
+  "haar": {
+    "clahe": true,
+    "scale_factor": 1.1,
+    "min_neighbors": 3
+  },
+  "yunet": {
+    "model": "2023mar",
+    "score": 0.9,
+    "clahe": false
+  }
+}

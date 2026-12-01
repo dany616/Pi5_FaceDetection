@@ -1,0 +1,35 @@
+{
+  "id": "EXP11",
+  "tag": "yunet-empty",
+  "started": "2026-12-01 20:43",
+  "note": "빈 화면 오검출 확인, score 0.3으로 기록 (0~5초 자리 비우는 시간 제외)",
+  "detector": "yunet_2023mar",
+  "score": 0.3,
+  "nms": 0.3,
+  "size": [
+    640,
+    400
+  ],
+  "clahe": false,
+  "duration": 35.0,
+  "show": true,
+  "script": [
+    [
+      0.0,
+      5.0,
+      "자리를 비워주세요 (카메라 밖으로)",
+      "leave"
+    ],
+    [
+      5.0,
+      35.0,
+      "빈 화면 촬영 중 (들어오지 마세요)",
+      "empty"
+    ]
+  ],
+  "screenshot_times": [
+    2.5,
+    20.0
+  ],
+  "screenshot_at": 10.0
+}

@@ -1,0 +1,31 @@
+<section id="pose" class="alt" data-transition="fade">
+<div class="head">
+<p class="eyebrow">신뢰도 기준 · EXP10</p>
+<h2>자세별 검출 결과</h2>
+</div>
+<div class="row" style="gap:24px">
+<div style="display:flex; flex-direction:column; gap:12px">
+<img class="shot" src="/_blob/d488a160944b0ccea077c839c89a758a" alt="정면 단계: 얼굴 중심 (361,167), 신뢰도 0.91" style="width:398px; height:249px">
+<p class="shot-cap"><b class="ink">정면</b> · t=13.0s<br>신뢰도 0.91 · (361,167)</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:12px">
+<img class="shot" src="/_blob/ab611ecf629dca58ab6e6585d6f81944" alt="고개 숙임 단계: 얼굴 중심 (351,208), 신뢰도 0.71" style="width:398px; height:249px">
+<p class="shot-cap"><b class="ink">고개 숙임</b> · t=7.9s<br>신뢰도 0.71 · (351,208)</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:12px">
+<img class="shot" src="/_blob/f9db91db0b362e94161c5269f87d1232" alt="왼쪽으로 고개 돌림 단계: 얼굴 중심 (391,167), 신뢰도 0.89" style="width:398px; height:249px">
+<p class="shot-cap"><b class="ink">왼쪽</b> · t=18.0s<br>신뢰도 0.89 · (391,167)</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:12px">
+<img class="shot" src="/_blob/ec37f44729cd883a1972cec563e104f3" alt="오른쪽으로 고개 돌림 단계: 얼굴 중심 (330,155), 신뢰도 0.87, 뒤쪽 모니터 속 얼굴에 회색 박스" style="width:398px; height:249px">
+<p class="shot-cap"><b class="ink">오른쪽</b> · t=23.1s<br>신뢰도 0.87 · (330,155)</p>
+</div>
+</div>
+<div class="row">
+<div class="card rise" style="flex:1; --i:0"><p class="val good">668/668</p><p class="cap">기준 0.5로 30초 전 구간 검출 (22.2 fps)</p></div>
+<div class="card rise" style="flex:1; --i:1"><p class="val bad">0.624</p><p class="cap">최저 신뢰도, 고개 숙임 구간</p></div>
+<div class="card rise" style="flex:1; --i:2"><p class="val">87프레임</p><p class="cap">두 번째 박스: 뒤쪽 모니터 속 얼굴. 가장 큰 얼굴 규칙으로 본인 유지</p></div>
+</div>
+<div class="foot"><p class="foot-src">EXP10 (YuNet, 기준 0.5, --script pose로 5초마다 동작 변경)</p><p class="foot-pg"></p></div>
+<aside>그래서 자세를 바꾸는 실험을 했습니다. 모니터에 동작 안내를 띄워 놓고 정면, 고개 숙임, 정면, 왼쪽, 오른쪽, 정면을 5초씩 했고, 기준을 0.5로 낮게 둔 채 매 프레임 점수를 기록했습니다. 사진 아래 숫자처럼 정면은 0.91인데 고개를 숙이면 0.71, 최저 0.624까지 내려갑니다. 그래도 0.5 기준에서는 668프레임 모두 잡혔고, 좌표도 동작을 따라 움직였습니다. 구간 평균으로 숙이면 cy가 193, 왼쪽은 cx 381, 오른쪽은 cx 335였습니다. 오른쪽 구간에서는 뒤쪽 모니터 화면 속 사람 얼굴이 두 번째 박스로 잡혔는데, 가장 큰 얼굴만 쓰는 규칙 덕분에 추적 대상은 계속 본인이었습니다.</aside>
+</section>

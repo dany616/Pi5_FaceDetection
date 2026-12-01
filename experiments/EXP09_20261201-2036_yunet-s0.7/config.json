@@ -1,0 +1,17 @@
+{
+  "id": "EXP09",
+  "tag": "yunet-s0.7",
+  "started": "2026-12-01 20:36",
+  "note": "score 0.7, 정면 고정 (EXP08과 같은 조건)",
+  "detector": "yunet_2023mar",
+  "score": 0.7,
+  "nms": 0.3,
+  "size": [
+    640,
+    400
+  ],
+  "clahe": false,
+  "duration": 30.0,
+  "show": true,
+  "screenshot_at": 10.0
+}
